@@ -54,12 +54,6 @@ A long pitch on HCA Healthcare for the Dodge & Cox competition (Dec 2024), cover
 
 ---
 
-## Outside of code
-
-I'm a Residence Don at Western, and I'm currently working as a lifeguard and swim instructor.
-
----
-
 ## Reach me
 
 [LinkedIn](https://www.linkedin.com/in/cclementho) · [Email](mailto:clementho2017@gmail.com)
