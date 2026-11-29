@@ -45,8 +45,11 @@ A long pitch on HCA Healthcare for the Dodge & Cox competition (Dec 2024), cover
 ## Tools I use
 
 **Languages:** Python, R, SQL, Java, C
+
 **Data:** pandas, NumPy, scikit-learn, statsmodels, DuckDB, Plotly
+
 **Web and backend:** FastAPI, React, Tailwind, PostgreSQL, SQLite
+
 **Other:** Git, GitHub Actions, Unix, HTML
 
 ---
