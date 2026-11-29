@@ -4,8 +4,6 @@ Third-year Honours Data Science student at Western University, originally from V
 
 I like building things that answer real questions with data. So far, that's meant grocery prices, housing costs, and almost 38 million Clash Royale battles.
 
-Looking for **Summer 2027 internships** in data science, data engineering, and product analytics.
-
 ---
 
 ## Projects
